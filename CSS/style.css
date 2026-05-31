@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+}
+
+
+
+.logo{
+  height: 100px;
+    
+}
+
+
+header {
+    background-color: #040486;
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    height: 105px;
+    align-items: center;
+
+}
+
+nav {
+    width: 450px;
+    color: azure;
+}
+
+
+ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-around;
+}
