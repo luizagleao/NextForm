@@ -8,6 +8,8 @@
 
     <link rel="stylesheet" href="/CSS/style.css">
 
+
+
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
 
 </head>
@@ -18,42 +20,146 @@
 
         <div>
             <img src="/IMG/LogoSGV2.svg" class="logo">
-    
+
         </div>
-    
+
         <nav>
             <ul>
-                <li><a href="#" class="btn-nav">HOME</a></li>
-                <li><a href="#" class="btn-nav">SOBRE</a></li>
-                <li><a href="#" class="btn-nav">MATRICULE-SE</a></li>
-                <li><a href="#" class="btn-nav">CONTATO</a></li>
+                <li><a href="#atividadesGrade" class="btn-nav">ATIVIDADES</a></li>
+                <li><a href="sobre.html" class="btn-nav">SOBRE</a></li>
+                <li><a href="#matricula" class="btn-nav">MATRICULE-SE</a></li>
+                <li><a href="#contato" class="btn-nav">CONTATO</a></li>
             </ul>
         </nav>
-    
-    </header>
-    
-    <img src="/IMG/BannerPrincipal.png">
-    
-    <div class="atividadesGrade">
-    
-        <div class="atividadesQuadro"> 
-            <img  src="/IMG/Crossfit.jpg" class="imgCross">
-            <h2>Crossfit</h2>
-            <p>
-                Ganhe força, resistência e condicionamento com treinos intensos e dinâmicos. 
-                Supere seus limites todos os dias com o CrossFit.
-            </p>
-            
-        
-        </div>
-        <div class="atividadesQuadro"> 2 </div>
-        <div class="atividadesQuadro">3 </div>
-        <div class="atividadesQuadro">4 </div>
-    
-    
-    </div>
-    
 
+    </header>
+
+    <img src="/IMG/BannerPrincipal.png">
+
+    <div id="atividadesGrade">
+
+
+        <div class="atividadesQuadro">
+
+            <img src="/IMG/Musculação.jpg" class="imgAtividade">
+            <h2>Musculação</h2>
+            <p>
+                Desenvolva força, aumente a massa muscular e melhore sua qualidade de vida com treinos
+                personalizados.
+            </p>
+
+        </div>
+
+        <div class="atividadesQuadro">
+
+            <img src="/IMG/Crossfit.jpg" class="imgAtividade">
+            <h2>CrossFit</h2>
+            <p>
+                Ganhe força, resistência e condicionamento com treinos intensos e dinâmicos.
+
+            </p>
+
+        </div>
+
+        <div class="atividadesQuadro">
+
+            <img src="/IMG/Spinnig.jpg" class="imgAtividade">
+            <h2>Spinning</h2>
+            <p>
+                Queime calorias e fortaleça o sistema cardiovascular em aulas animadas e cheias de energia.
+                Pedale no seu ritmo e evolua a cada treino.
+            </p>
+
+        </div>
+
+        <div class="atividadesQuadro">
+
+            <img src="/IMG/Dança.jpg" class="imgAtividade">
+            <h2>Dança</h2>
+            <p>
+                Divirta-se enquanto se exercita. Desenvolva coordenação, ritmo e condicionamento físico
+                em aulas envolventes.
+            </p>
+
+        </div>
+
+        <div class="atividadesQuadro">
+
+            <img src="/IMG/Boxe.png" class="imgAtividade">
+            <h2>Boxe</h2>
+            <p>
+                Aprimore força, agilidade e disciplina com treinos que combinam técnica e condicionamento.
+
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+    </div>
+
+    <section id="matricula" class="formularioMatricula">
+        <h2>Faça sua Matrícula</h2>
+
+        <form id="formularioMatricula">
+            <input type="text" placeholder="Nome completo" required>
+
+            <input type="email" placeholder="E-mail" required>
+
+            <input type="tel" placeholder="Telefone" required>
+
+            <input type="date" required>
+
+            <select required>
+                <option value="">Escolha uma modalidade</option>
+                <option>Musculação</option>
+                <option>CrossFit</option>
+                <option>Spinning</option>
+                <option>Dança</option>
+                <option>Boxe</option>
+            </select>
+
+            <textarea placeholder="Observações (opcional)" rows="4"></textarea>
+
+            <button type="submit">Quero me Matricular</button>
+        </form>
+    </section>
+
+
+    <footer id="contato" class="rodape">
+        <div class="rodapeConteudo">
+
+            <div class="rodapeInfo">
+                <h3>Next Form</h3>
+                <p>Transformando vidas através da atividade física.</p>
+            </div>
+
+            <div class="rodapeContato">
+                <h3>Contato</h3>
+                <p>📞 (11) 99789-9458</p>
+                <p>📱 WhatsApp: (11) 99789-9458</p>
+                <p>✉️ contato@nextform.com.br</p>
+            </div>
+
+            <div class="rodapeEndereco">
+                <h3>Endereço</h3>
+                <p>Rua das Garças, 123</p>
+                <p>Cajamar - SP</p>
+                <p>CEP: 07750-000</p>
+            </div>
+
+        </div>
+
+        <div class="rodapeCopyright">
+            <p>© 2026 Next Form. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="/JS/home.js"></script>
 </body>
 
 </html>
